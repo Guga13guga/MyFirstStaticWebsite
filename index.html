@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ჩემი პირველი სტატიკური ვებსაიტი">
+  <title>ჩემი პირველი ვებსაიტი</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="logo" href="#home">ჩემი საიტი<span>.</span></a>
+      <nav aria-label="მთავარი მენიუ">
+        <a href="#about">შესახებ</a>
+        <a href="#technologies">ტექნოლოგიები</a>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">
+        მუქი თემა
+      </button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero container" aria-labelledby="hero-title">
+      <p class="eyebrow">გამარჯობა, მსოფლიო!</p>
+      <h1 id="hero-title">კეთილი იყოს შენი მობრძანება ჩემს პირველ ვებსაიტზე.</h1>
+      <p class="intro">პატარა იდეები დიდი საქმეების დასაწყისია. ეს გვერდი შექმნილია ვებდეველოპმენტში პირველი ნაბიჯების გადასადგმელად.</p>
+      <a class="button" href="#about">გაიგე მეტი <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <p class="eyebrow">პირველი ნაბიჯი</p>
+        <h2>საიტის შესახებ</h2>
+        <p class="section-description">ეს არის მარტივი სტატიკური ვებსაიტი, რომელიც მუშაობს პირდაპირ ბრაუზერში და არ საჭიროებს სერვერს ან დამატებით ბიბლიოთეკებს.</p>
+      </div>
+    </section>
+
+    <section id="technologies" class="section container">
+      <p class="eyebrow">როგორ შეიქმნა</p>
+      <h2>სამი ძირითადი ნაწილი</h2>
+      <div class="cards">
+        <article class="card">
+          <span class="card-number">01</span>
+          <h3>HTML</h3>
+          <p>ქმნის გვერდის სტრუქტურასა და შიგთავსს.</p>
+        </article>
+        <article class="card">
+          <span class="card-number">02</span>
+          <h3>CSS</h3>
+          <p>გვერდს ანიჭებს ფერებს, ფორმებსა და სტილს.</p>
+        </article>
+        <article class="card">
+          <span class="card-number">03</span>
+          <h3>JavaScript</h3>
+          <p>საიტს ინტერაქტიულობას მატებს.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">შექმნილია HTML, CSS და JavaScript-ით.</div>
+  </footer>
+</body>
+</html>
