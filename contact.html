@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7fb">
+  <meta name="description" content="დაუკავშირდი პროექტის ავტორს GitHub-ის საშუალებით.">
+  <title>კონტაქტი — ჩემი სივრცე</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">შიგთავსზე გადასვლა</a>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="logo" href="index.html" aria-label="ჩემი სივრცე — მთავარი">
+        <span class="logo-mark" aria-hidden="true">გ.</span><span>ჩემი სივრცე</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="menu-icon" aria-hidden="true"></span><span class="menu-label">მენიუ</span>
+      </button>
+      <nav class="site-nav" id="primary-navigation" aria-label="მთავარი ნავიგაცია">
+        <a href="index.html">მთავარი</a>
+        <a href="about.html">ჩემ შესახებ</a>
+        <a href="projects.html">პროექტები</a>
+        <a href="contact.html" aria-current="page">კონტაქტი</a>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">მუქი თემა</button>
+    </div>
+  </header>
+  <main id="main" class="page-main">
+    <section class="page-intro container">
+      <p class="eyebrow">კონტაქტი</p>
+      <h1>იდეა გაქვს? გავაგრძელოთ საუბარი.</h1>
+      <p>რჩევა, გამოხმაურება თუ ახალი იდეა — შეგიძლია პროექტის გვერდზე მომწერო ან კოდი დაათვალიერო.</p>
+    </section>
+    <section class="content-section container">
+      <div class="content-panel contact-panel">
+        <div>
+          <h2>მოდი, დავუკავშირდეთ</h2>
+          <p>ეს ვებსაიტი მუდმივად ვითარდება. შენი გამოხმაურება დამეხმარება, შემდეგი ვერსია კიდევ უკეთესი გავხადო.</p>
+          <p>პროექტის GitHub გვერდზე შეგიძლია გახსნა issue, გააზიარო იდეა ან უბრალოდ ნახო, როგორ არის საიტი აწყობილი.</p>
+        </div>
+        <div class="contact-actions">
+          <p>იპოვე პროექტი GitHub-ზე</p>
+          <a class="button button-primary" href="https://github.com/Guga13guga/MyFirstStaticWebsite">გახსენი რეპოზიტორია <span aria-hidden="true">↗</span></a>
+          <button class="button button-quiet" type="button" data-copy-site>საიტის მისამართის კოპირება</button>
+          <span class="copy-status" role="status" aria-live="polite"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="logo footer-logo" href="index.html"><span class="logo-mark" aria-hidden="true">გ.</span><span>ჩემი სივრცე</span></a>
+      <p>პატარა ნაბიჯებით, დიდი იდეებისკენ.</p>
+      <a class="footer-link" href="https://github.com/Guga13guga/MyFirstStaticWebsite">GitHub-ზე ნახვა <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>

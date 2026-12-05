@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7fb">
+  <meta name="description" content="ჩემი ვებ-პროექტები და შემდეგი სასწავლო იდეები.">
+  <title>პროექტები — ჩემი სივრცე</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">შიგთავსზე გადასვლა</a>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="logo" href="index.html" aria-label="ჩემი სივრცე — მთავარი">
+        <span class="logo-mark" aria-hidden="true">გ.</span><span>ჩემი სივრცე</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="menu-icon" aria-hidden="true"></span><span class="menu-label">მენიუ</span>
+      </button>
+      <nav class="site-nav" id="primary-navigation" aria-label="მთავარი ნავიგაცია">
+        <a href="index.html">მთავარი</a>
+        <a href="about.html">ჩემ შესახებ</a>
+        <a href="projects.html" aria-current="page">პროექტები</a>
+        <a href="contact.html">კონტაქტი</a>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">მუქი თემა</button>
+    </div>
+  </header>
+  <main id="main" class="page-main">
+    <section class="page-intro container">
+      <p class="eyebrow">პროექტები და ექსპერიმენტები</p>
+      <h1>სწავლა პრაქტიკით უფრო საინტერესოა.</h1>
+      <p>აქ ვაგროვებ იმ ვებ-იდეებს, რომლებზეც ვმუშაობ. ზოგი უკვე მზადაა, ზოგი კი შემდეგი პატარა გამოწვევაა.</p>
+    </section>
+    <section class="content-section container">
+      <div class="project-grid">
+        <article class="project-card">
+          <span class="tag">გამოქვეყნებულია</span>
+          <h3>ჩემი პირველი ვებსაიტი</h3>
+          <p>მრავალგვერდიანი სტატიკური პორტფოლიო, რომელიც HTML, CSS და JavaScript-ით შეიქმნა. დიზაინი მობილურზეც კარგად მუშაობს და მუქი თემაც აქვს.</p>
+          <div class="card-link"><a href="index.html">საიტის ნახვა ↗</a><a href="https://github.com/Guga13guga/MyFirstStaticWebsite">კოდი ↗</a></div>
+        </article>
+        <article class="project-card">
+          <span class="tag">შემდეგი იდეა</span>
+          <h3>ინტერაქტიული კალკულატორი</h3>
+          <p>მცირე JavaScript პროექტი, რომლითაც მოვლენების დამუშავებასა და შეყვანის კონტროლს შევისწავლი.</p>
+          <div class="card-link"><span>გეგმაშია</span></div>
+        </article>
+        <article class="project-card">
+          <span class="tag">შემდეგი იდეა</span>
+          <h3>სწავლის ჩანაწერები</h3>
+          <p>მარტივი გვერდი მოკლე ჩანაწერებისთვის, სასარგებლო ბმულებისა და ახალი აღმოჩენებისთვის.</p>
+          <div class="card-link"><span>გეგმაშია</span></div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="logo footer-logo" href="index.html"><span class="logo-mark" aria-hidden="true">გ.</span><span>ჩემი სივრცე</span></a>
+      <p>პატარა ნაბიჯებით, დიდი იდეებისკენ.</p>
+      <a class="footer-link" href="https://github.com/Guga13guga/MyFirstStaticWebsite">GitHub-ზე ნახვა <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+</body>
+</html>
