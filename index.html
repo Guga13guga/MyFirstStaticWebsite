@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('theme');
+        var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (error) {
+        /* localStorage unavailable — fall back to default light theme */
+      }
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f7fb">
+  <meta name="description" content="პირადი ვებ-პროექტი — სწავლა იდეიდან ცოცხალ ვებსაიტამდე.">
+  <title>მთავარი — ჩემი სივრცე</title>
+  <link rel="canonical" href="https://guga13guga.github.io/MyFirstStaticWebsite/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ჩემი სივრცე">
+  <meta property="og:title" content="მთავარი — ჩემი სივრცე">
+  <meta property="og:description" content="პირადი ვებ-პროექტი — სწავლა იდეიდან ცოცხალ ვებსაიტამდე.">
+  <meta property="og:url" content="https://guga13guga.github.io/MyFirstStaticWebsite/">
+  <meta property="og:image" content="https://guga13guga.github.io/MyFirstStaticWebsite/favicon-512.png">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="მთავარი — ჩემი სივრცე">
+  <meta name="twitter:description" content="პირადი ვებ-პროექტი — სწავლა იდეიდან ცოცხალ ვებსაიტამდე.">
+  <meta name="twitter:image" content="https://guga13guga.github.io/MyFirstStaticWebsite/favicon-512.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">შიგთავსზე გადასვლა</a>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="logo" href="index.html" aria-label="ჩემი სივრცე — მთავარი">
+        <span class="logo-mark" aria-hidden="true">გ.</span>
+        <span>ჩემი სივრცე</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="menu-label">მენიუ</span>
+      </button>
+      <nav class="site-nav" id="primary-navigation" aria-label="მთავარი ნავიგაცია">
+        <a href="index.html" aria-current="page">მთავარი</a>
+        <a href="about.html">ჩემ შესახებ</a>
+        <a href="projects.html">პროექტები</a>
+        <a href="contact.html">კონტაქტი</a>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">
+        მუქი თემა
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> ჩემი პირველი ვებ-პორტფოლიო</p>
+        <h1 id="hero-title">იდეებიდან <span class="text-gradient">ცოცხალ ვებსაიტებამდე.</span></h1>
+        <p class="hero-description">ეს სივრცე ჩემი სწავლისა და ცდის პროცესს აერთიანებს. აქ ნახავ, რას ვქმნი, რას ვსწავლობ და რა იდეები მოდის შემდეგ.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="projects.html">პროექტების ნახვა <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="about.html">ჩემ შესახებ</a>
+        </div>
+        <div class="skill-list" aria-label="გამოყენებული ტექნოლოგიები">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+        </div>
+        <dl class="stat-row">
+          <div>
+            <dt>4</dt>
+            <dd>გვერდი საიტზე</dd>
+          </div>
+          <div>
+            <dt>3</dt>
+            <dd>ძირითადი ტექნოლოგია</dd>
+          </div>
+          <div>
+            <dt>100%</dt>
+            <dd>ღია კოდი GitHub-ზე</dd>
+          </div>
+        </dl>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="code-card">
+          <div class="code-card-top"><span></span><span></span><span></span></div>
+          <p><span class="code-muted">&lt;html&gt;</span></p>
+          <p class="code-indent"><span class="code-purple">&lt;h1&gt;</span>გამარჯობა!<span class="code-purple">&lt;/h1&gt;</span></p>
+          <p class="code-indent"><span class="code-green">ვქმნი</span> <span class="code-yellow">რაღაც ახალს</span></p>
+          <p><span class="code-muted">&lt;/html&gt;</span></p>
+          <div class="code-cursor"></div>
+        </div>
+        <span class="art-label art-label-top">კრეატიულობა</span>
+        <span class="art-label art-label-bottom">კოდი + იდეები</span>
+      </div>
+    </section>
+
+    <section class="section section-soft">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">დაათვალიერე</p>
+          <h2>ყველაფერი ერთ პატარა სივრცეში.</h2>
+          <p>ეს ვებსაიტი მუდმივად იზრდება — ისევე, როგორც ჩემი ცოდნა.</p>
+        </div>
+        <div class="feature-grid">
+          <a class="feature-card reveal reveal-1" href="about.html">
+            <span class="feature-icon icon-about" aria-hidden="true">01</span>
+            <span class="feature-kicker">ვინ ვარ</span>
+            <h3>ჩემ შესახებ</h3>
+            <p>ჩემი სასწავლო გზა, ინტერესები და ის, რაც ახალი საიტის შექმნაში მომწონს.</p>
+            <span class="card-link">გაიცანი <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="feature-card reveal reveal-2" href="projects.html">
+            <span class="feature-icon icon-projects" aria-hidden="true">02</span>
+            <span class="feature-kicker">რას ვქმნი</span>
+            <h3>პროექტები</h3>
+            <p>პატარა ვებ-ექსპერიმენტები და იდეები, რომლებსაც შემდეგ განვახორციელებ.</p>
+            <span class="card-link">დაათვალიერე <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="feature-card reveal reveal-3" href="contact.html">
+            <span class="feature-icon icon-contact" aria-hidden="true">03</span>
+            <span class="feature-kicker">მომწერე</span>
+            <h3>კონტაქტი</h3>
+            <p>გაქვს იდეა ან რჩევა? ნახე პროექტის რეპოზიტორია და გამომეხმაურე.</p>
+            <span class="card-link">დაკავშირება <span aria-hidden="true">→</span></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section">
+      <div class="callout reveal">
+        <div>
+          <p class="eyebrow">ყოველი დღე ახალი შესაძლებლობაა</p>
+          <h2>საუკეთესო სწავლა კეთებით იწყება.</h2>
+          <p>ეს საიტიც ასე შეიქმნა — ერთი გვერდით დაიწყო და ახლა უკვე ახალ იდეებს მასპინძლობს.</p>
+        </div>
+        <a class="button button-light" href="projects.html">ჩემი ნამუშევრები <span aria-hidden="true">↗</span></a>
+        <span class="callout-orb" aria-hidden="true"></span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a class="logo footer-logo" href="index.html"><span class="logo-mark" aria-hidden="true">გ.</span><span>ჩემი სივრცე</span></a>
+        <p>პატარა ნაბიჯებით, დიდი იდეებისკენ.</p>
+      </div>
+      <nav class="footer-nav" aria-label="ქვედა ნავიგაცია">
+        <a href="index.html">მთავარი</a>
+        <a href="about.html">ჩემ შესახებ</a>
+        <a href="projects.html">პროექტები</a>
+        <a href="contact.html">კონტაქტი</a>
+      </nav>
+      <a class="footer-link" href="https://github.com/Guga13guga/MyFirstStaticWebsite">GitHub-ზე ნახვა <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="current-year"></span> ჩემი სივრცე. ყველა უფლება დაცულია.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" aria-label="გვერდის თავში ასვლა">
+    <span aria-hidden="true">↑</span>
+  </button>
+</body>
+</html>
