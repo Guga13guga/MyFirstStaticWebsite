@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('theme');
+        var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (error) {
+        /* localStorage unavailable — fall back to default light theme */
+      }
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f6f7fb">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="გვერდი ვერ მოიძებნა — დაბრუნდი მთავარ გვერდზე.">
+  <title>404 — გვერდი ვერ მოიძებნა</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon.ico" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">შიგთავსზე გადასვლა</a>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="logo" href="index.html" aria-label="ჩემი სივრცე — მთავარი">
+        <span class="logo-mark" aria-hidden="true">გ.</span><span>ჩემი სივრცე</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+        <span class="menu-icon" aria-hidden="true"></span><span class="menu-label">მენიუ</span>
+      </button>
+      <nav class="site-nav" id="primary-navigation" aria-label="მთავარი ნავიგაცია">
+        <a href="index.html">მთავარი</a>
+        <a href="about.html">ჩემ შესახებ</a>
+        <a href="projects.html">პროექტები</a>
+        <a href="contact.html">კონტაქტი</a>
+      </nav>
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">მუქი თემა</button>
+    </div>
+  </header>
+  <main id="main" class="page-main">
+    <div class="container">
+      <section class="error-page">
+        <p class="error-code" aria-hidden="true">404</p>
+        <h1>ეს გვერდი ვერ მოიძებნა.</h1>
+        <p>შეიძლება მისამართი შეიცვალა ან აკრეფისას შეცდომა მოხდა. დაბრუნდი მთავარ გვერდზე და იქიდან განაგრძე ნავიგაცია.</p>
+        <a class="button button-primary" href="index.html">მთავარ გვერდზე დაბრუნება <span aria-hidden="true">↗</span></a>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a class="logo footer-logo" href="index.html"><span class="logo-mark" aria-hidden="true">გ.</span><span>ჩემი სივრცე</span></a>
+        <p>პატარა ნაბიჯებით, დიდი იდეებისკენ.</p>
+      </div>
+      <nav class="footer-nav" aria-label="ქვედა ნავიგაცია">
+        <a href="index.html">მთავარი</a>
+        <a href="about.html">ჩემ შესახებ</a>
+        <a href="projects.html">პროექტები</a>
+        <a href="contact.html">კონტაქტი</a>
+      </nav>
+      <a class="footer-link" href="https://github.com/Guga13guga/MyFirstStaticWebsite">GitHub-ზე ნახვა <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="container footer-bottom">
+      <p>© <span id="current-year"></span> ჩემი სივრცე. ყველა უფლება დაცულია.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="back-to-top" aria-label="გვერდის თავში ასვლა">
+    <span aria-hidden="true">↑</span>
+  </button>
+</body>
+</html>
