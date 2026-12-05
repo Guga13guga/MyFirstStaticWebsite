@@ -10,6 +10,13 @@
       } catch (error) {
         /* localStorage unavailable — fall back to default light theme */
       }
+      try {
+        var storedLang = localStorage.getItem('lang');
+        var lang = storedLang || (navigator.language && navigator.language.slice(0, 2) === 'en' ? 'en' : 'ka');
+        document.documentElement.setAttribute('lang', lang);
+      } catch (error) {
+        /* localStorage unavailable — fall back to default Georgian */
+      }
       document.documentElement.classList.add('js');
     })();
   </script>
@@ -18,8 +25,8 @@
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f6f7fb">
   <meta name="robots" content="noindex">
-  <meta name="description" content="გვერდი ვერ მოიძებნა — დაბრუნდი მთავარ გვერდზე.">
-  <title>404 — გვერდი ვერ მოიძებნა</title>
+  <meta name="description" content="გვერდი ვერ მოიძებნა — დაბრუნდი მთავარ გვერდზე." data-i18n-attr="content:notfound_meta_description">
+  <title data-i18n="notfound_meta_title">404 — გვერდი ვერ მოიძებნა</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="32x32">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -28,21 +35,22 @@
   <script src="script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">შიგთავსზე გადასვლა</a>
+  <a class="skip-link" href="#main" data-i18n="skip_link">შიგთავსზე გადასვლა</a>
   <header class="site-header">
     <div class="container header-content">
-      <a class="logo" href="index.html" aria-label="ჩემი სივრცე — მთავარი">
-        <span class="logo-mark" aria-hidden="true">გ.</span><span>ჩემი სივრცე</span>
+      <a class="logo" href="index.html" aria-label="ჩემი სივრცე — მთავარი" data-i18n-attr="aria-label:logo_aria">
+        <span class="logo-mark" aria-hidden="true">გ.</span><span data-i18n="logo_text">ჩემი სივრცე</span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
-        <span class="menu-icon" aria-hidden="true"></span><span class="menu-label">მენიუ</span>
+        <span class="menu-icon" aria-hidden="true"></span><span class="menu-label" data-i18n="menu_open">მენიუ</span>
       </button>
-      <nav class="site-nav" id="primary-navigation" aria-label="მთავარი ნავიგაცია">
-        <a href="index.html">მთავარი</a>
-        <a href="about.html">ჩემ შესახებ</a>
-        <a href="projects.html">პროექტები</a>
-        <a href="contact.html">კონტაქტი</a>
+      <nav class="site-nav" id="primary-navigation" aria-label="მთავარი ნავიგაცია" data-i18n-attr="aria-label:nav_aria">
+        <a href="index.html" data-i18n="nav_home">მთავარი</a>
+        <a href="about.html" data-i18n="nav_about">ჩემ შესახებ</a>
+        <a href="projects.html" data-i18n="nav_projects">პროექტები</a>
+        <a href="contact.html" data-i18n="nav_contact">კონტაქტი</a>
       </nav>
+      <button id="lang-toggle" class="lang-toggle" type="button" aria-pressed="false" aria-label="ენის გადართვა">EN</button>
       <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">მუქი თემა</button>
     </div>
   </header>
@@ -50,32 +58,32 @@
     <div class="container">
       <section class="error-page">
         <p class="error-code" aria-hidden="true">404</p>
-        <h1>ეს გვერდი ვერ მოიძებნა.</h1>
-        <p>შეიძლება მისამართი შეიცვალა ან აკრეფისას შეცდომა მოხდა. დაბრუნდი მთავარ გვერდზე და იქიდან განაგრძე ნავიგაცია.</p>
-        <a class="button button-primary" href="index.html">მთავარ გვერდზე დაბრუნება <span aria-hidden="true">↗</span></a>
+        <h1 data-i18n="notfound_title">ეს გვერდი ვერ მოიძებნა.</h1>
+        <p data-i18n="notfound_desc">შეიძლება მისამართი შეიცვალა ან აკრეფისას შეცდომა მოხდა. დაბრუნდი მთავარ გვერდზე და იქიდან განაგრძე ნავიგაცია.</p>
+        <a class="button button-primary" href="index.html"><span data-i18n="notfound_button">მთავარ გვერდზე დაბრუნება</span> <span aria-hidden="true">↗</span></a>
       </section>
     </div>
   </main>
   <footer class="site-footer">
     <div class="container footer-content">
       <div class="footer-brand">
-        <a class="logo footer-logo" href="index.html"><span class="logo-mark" aria-hidden="true">გ.</span><span>ჩემი სივრცე</span></a>
-        <p>პატარა ნაბიჯებით, დიდი იდეებისკენ.</p>
+        <a class="logo footer-logo" href="index.html"><span class="logo-mark" aria-hidden="true">გ.</span><span data-i18n="logo_text">ჩემი სივრცე</span></a>
+        <p data-i18n="footer_tagline">პატარა ნაბიჯებით, დიდი იდეებისკენ.</p>
       </div>
-      <nav class="footer-nav" aria-label="ქვედა ნავიგაცია">
-        <a href="index.html">მთავარი</a>
-        <a href="about.html">ჩემ შესახებ</a>
-        <a href="projects.html">პროექტები</a>
-        <a href="contact.html">კონტაქტი</a>
+      <nav class="footer-nav" aria-label="ქვედა ნავიგაცია" data-i18n-attr="aria-label:footer_nav_aria">
+        <a href="index.html" data-i18n="nav_home">მთავარი</a>
+        <a href="about.html" data-i18n="nav_about">ჩემ შესახებ</a>
+        <a href="projects.html" data-i18n="nav_projects">პროექტები</a>
+        <a href="contact.html" data-i18n="nav_contact">კონტაქტი</a>
       </nav>
-      <a class="footer-link" href="https://github.com/Guga13guga/MyFirstStaticWebsite">GitHub-ზე ნახვა <span aria-hidden="true">↗</span></a>
+      <a class="footer-link" href="https://github.com/Guga13guga/MyFirstStaticWebsite"><span data-i18n="footer_github">GitHub-ზე ნახვა</span> <span aria-hidden="true">↗</span></a>
     </div>
     <div class="container footer-bottom">
-      <p>© <span id="current-year"></span> ჩემი სივრცე. ყველა უფლება დაცულია.</p>
+      <p>© <span id="current-year"></span> <span data-i18n="footer_rights">ჩემი სივრცე. ყველა უფლება დაცულია.</span></p>
     </div>
   </footer>
 
-  <button type="button" class="back-to-top" aria-label="გვერდის თავში ასვლა">
+  <button type="button" class="back-to-top" aria-label="გვერდის თავში ასვლა" data-i18n-attr="aria-label:back_to_top_aria">
     <span aria-hidden="true">↑</span>
   </button>
 </body>

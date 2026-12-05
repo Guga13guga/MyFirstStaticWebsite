@@ -164,6 +164,7 @@ button {
 
 .site-nav a,
 .theme-toggle,
+.lang-toggle,
 .menu-toggle {
   border: 0;
   border-radius: 0.7rem;
@@ -185,6 +186,7 @@ button {
 }
 
 .theme-toggle,
+.lang-toggle,
 .menu-toggle {
   min-height: 42px;
   padding: 0.55rem 0.85rem;
@@ -196,13 +198,20 @@ button {
 }
 
 .theme-toggle:hover,
+.lang-toggle:hover,
 .menu-toggle:hover {
   border-color: var(--accent);
 }
 
 .theme-toggle:active,
+.lang-toggle:active,
 .menu-toggle:active {
   transform: scale(0.96);
+}
+
+.lang-toggle {
+  font-weight: 700;
+  letter-spacing: 0.02em;
 }
 
 .menu-icon {
@@ -1057,11 +1066,15 @@ h1 {
 
   .menu-toggle {
     display: inline-flex;
-    order: 2;
+    order: 3;
+  }
+
+  .lang-toggle {
+    order: 1;
   }
 
   .theme-toggle {
-    order: 3;
+    order: 2;
   }
 
   .site-nav {
@@ -1116,6 +1129,7 @@ h1 {
   }
 
   .theme-toggle,
+  .lang-toggle,
   .menu-toggle {
     min-height: 38px;
     padding: 0.45rem 0.6rem;

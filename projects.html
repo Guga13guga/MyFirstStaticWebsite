@@ -10,6 +10,13 @@
       } catch (error) {
         /* localStorage unavailable — fall back to default light theme */
       }
+      try {
+        var storedLang = localStorage.getItem('lang');
+        var lang = storedLang || (navigator.language && navigator.language.slice(0, 2) === 'en' ? 'en' : 'ka');
+        document.documentElement.setAttribute('lang', lang);
+      } catch (error) {
+        /* localStorage unavailable — fall back to default Georgian */
+      }
       document.documentElement.classList.add('js');
     })();
   </script>
@@ -17,18 +24,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#f6f7fb">
-  <meta name="description" content="ჩემი ვებ-პროექტები და შემდეგი სასწავლო იდეები.">
-  <title>პროექტები — ჩემი სივრცე</title>
+  <meta name="description" content="ჩემი ვებ-პროექტები და შემდეგი სასწავლო იდეები." data-i18n-attr="content:projects_meta_description">
+  <title data-i18n="projects_meta_title">პროექტები — ჩემი სივრცე</title>
   <link rel="canonical" href="https://guga13guga.github.io/MyFirstStaticWebsite/projects.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ჩემი სივრცე">
-  <meta property="og:title" content="პროექტები — ჩემი სივრცე">
-  <meta property="og:description" content="ჩემი ვებ-პროექტები და შემდეგი სასწავლო იდეები.">
+  <meta property="og:title" content="პროექტები — ჩემი სივრცე" data-i18n-attr="content:projects_meta_title">
+  <meta property="og:description" content="ჩემი ვებ-პროექტები და შემდეგი სასწავლო იდეები." data-i18n-attr="content:projects_meta_description">
   <meta property="og:url" content="https://guga13guga.github.io/MyFirstStaticWebsite/projects.html">
   <meta property="og:image" content="https://guga13guga.github.io/MyFirstStaticWebsite/favicon-512.png">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="პროექტები — ჩემი სივრცე">
-  <meta name="twitter:description" content="ჩემი ვებ-პროექტები და შემდეგი სასწავლო იდეები.">
+  <meta name="twitter:title" content="პროექტები — ჩემი სივრცე" data-i18n-attr="content:projects_meta_title">
+  <meta name="twitter:description" content="ჩემი ვებ-პროექტები და შემდეგი სასწავლო იდეები." data-i18n-attr="content:projects_meta_description">
   <meta name="twitter:image" content="https://guga13guga.github.io/MyFirstStaticWebsite/favicon-512.png">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="32x32">
@@ -38,49 +45,50 @@
   <script src="script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">შიგთავსზე გადასვლა</a>
+  <a class="skip-link" href="#main" data-i18n="skip_link">შიგთავსზე გადასვლა</a>
   <header class="site-header">
     <div class="container header-content">
-      <a class="logo" href="index.html" aria-label="ჩემი სივრცე — მთავარი">
-        <span class="logo-mark" aria-hidden="true">გ.</span><span>ჩემი სივრცე</span>
+      <a class="logo" href="index.html" aria-label="ჩემი სივრცე — მთავარი" data-i18n-attr="aria-label:logo_aria">
+        <span class="logo-mark" aria-hidden="true">გ.</span><span data-i18n="logo_text">ჩემი სივრცე</span>
       </a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
-        <span class="menu-icon" aria-hidden="true"></span><span class="menu-label">მენიუ</span>
+        <span class="menu-icon" aria-hidden="true"></span><span class="menu-label" data-i18n="menu_open">მენიუ</span>
       </button>
-      <nav class="site-nav" id="primary-navigation" aria-label="მთავარი ნავიგაცია">
-        <a href="index.html">მთავარი</a>
-        <a href="about.html">ჩემ შესახებ</a>
-        <a href="projects.html" aria-current="page">პროექტები</a>
-        <a href="contact.html">კონტაქტი</a>
+      <nav class="site-nav" id="primary-navigation" aria-label="მთავარი ნავიგაცია" data-i18n-attr="aria-label:nav_aria">
+        <a href="index.html" data-i18n="nav_home">მთავარი</a>
+        <a href="about.html" data-i18n="nav_about">ჩემ შესახებ</a>
+        <a href="projects.html" aria-current="page" data-i18n="nav_projects">პროექტები</a>
+        <a href="contact.html" data-i18n="nav_contact">კონტაქტი</a>
       </nav>
+      <button id="lang-toggle" class="lang-toggle" type="button" aria-pressed="false" aria-label="ენის გადართვა">EN</button>
       <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">მუქი თემა</button>
     </div>
   </header>
   <main id="main" class="page-main">
     <section class="page-intro container">
-      <p class="eyebrow">პროექტები და ექსპერიმენტები</p>
-      <h1>სწავლა პრაქტიკით უფრო საინტერესოა.</h1>
-      <p>აქ ვაგროვებ იმ ვებ-იდეებს, რომლებზეც ვმუშაობ. ზოგი უკვე მზადაა, ზოგი კი შემდეგი პატარა გამოწვევაა.</p>
+      <p class="eyebrow" data-i18n="projects_intro_eyebrow">პროექტები და ექსპერიმენტები</p>
+      <h1 data-i18n="projects_intro_title">სწავლა პრაქტიკით უფრო საინტერესოა.</h1>
+      <p data-i18n="projects_intro_desc">აქ ვაგროვებ იმ ვებ-იდეებს, რომლებზეც ვმუშაობ. ზოგი უკვე მზადაა, ზოგი კი შემდეგი პატარა გამოწვევაა.</p>
     </section>
     <section class="content-section container">
       <div class="project-grid">
         <article class="project-card reveal reveal-1">
-          <span class="tag">გამოქვეყნებულია</span>
-          <h3>ჩემი პირველი ვებსაიტი</h3>
-          <p>მრავალგვერდიანი სტატიკური პორტფოლიო, რომელიც HTML, CSS და JavaScript-ით შეიქმნა. დიზაინი მობილურზეც კარგად მუშაობს და მუქი თემაც აქვს.</p>
-          <div class="card-link"><a href="index.html">საიტის ნახვა ↗</a><a href="https://github.com/Guga13guga/MyFirstStaticWebsite">კოდი ↗</a></div>
+          <span class="tag" data-i18n="projects_card1_tag">გამოქვეყნებულია</span>
+          <h3 data-i18n="projects_card1_title">ჩემი პირველი ვებსაიტი</h3>
+          <p data-i18n="projects_card1_desc">მრავალგვერდიანი სტატიკური პორტფოლიო, რომელიც HTML, CSS და JavaScript-ით შეიქმნა. დიზაინი მობილურზეც კარგად მუშაობს და მუქი თემაც აქვს.</p>
+          <div class="card-link"><a href="index.html"><span data-i18n="projects_card1_link1">საიტის ნახვა</span> ↗</a><a href="https://github.com/Guga13guga/MyFirstStaticWebsite"><span data-i18n="projects_card1_link2">კოდი</span> ↗</a></div>
         </article>
         <article class="project-card reveal reveal-2">
-          <span class="tag">შემდეგი იდეა</span>
-          <h3>ინტერაქტიული კალკულატორი</h3>
-          <p>მცირე JavaScript პროექტი, რომლითაც მოვლენების დამუშავებასა და შეყვანის კონტროლს შევისწავლი.</p>
-          <div class="card-link"><span>გეგმაშია</span></div>
+          <span class="tag" data-i18n="projects_card2_tag">შემდეგი იდეა</span>
+          <h3 data-i18n="projects_card2_title">ინტერაქტიული კალკულატორი</h3>
+          <p data-i18n="projects_card2_desc">მცირე JavaScript პროექტი, რომლითაც მოვლენების დამუშავებასა და შეყვანის კონტროლს შევისწავლი.</p>
+          <div class="card-link"><span data-i18n="projects_card_status">გეგმაშია</span></div>
         </article>
         <article class="project-card reveal reveal-3">
-          <span class="tag">შემდეგი იდეა</span>
-          <h3>სწავლის ჩანაწერები</h3>
-          <p>მარტივი გვერდი მოკლე ჩანაწერებისთვის, სასარგებლო ბმულებისა და ახალი აღმოჩენებისთვის.</p>
-          <div class="card-link"><span>გეგმაშია</span></div>
+          <span class="tag" data-i18n="projects_card3_tag">შემდეგი იდეა</span>
+          <h3 data-i18n="projects_card3_title">სწავლის ჩანაწერები</h3>
+          <p data-i18n="projects_card3_desc">მარტივი გვერდი მოკლე ჩანაწერებისთვის, სასარგებლო ბმულებისა და ახალი აღმოჩენებისთვის.</p>
+          <div class="card-link"><span data-i18n="projects_card_status">გეგმაშია</span></div>
         </article>
       </div>
     </section>
@@ -88,23 +96,23 @@
   <footer class="site-footer">
     <div class="container footer-content">
       <div class="footer-brand">
-        <a class="logo footer-logo" href="index.html"><span class="logo-mark" aria-hidden="true">გ.</span><span>ჩემი სივრცე</span></a>
-        <p>პატარა ნაბიჯებით, დიდი იდეებისკენ.</p>
+        <a class="logo footer-logo" href="index.html"><span class="logo-mark" aria-hidden="true">გ.</span><span data-i18n="logo_text">ჩემი სივრცე</span></a>
+        <p data-i18n="footer_tagline">პატარა ნაბიჯებით, დიდი იდეებისკენ.</p>
       </div>
-      <nav class="footer-nav" aria-label="ქვედა ნავიგაცია">
-        <a href="index.html">მთავარი</a>
-        <a href="about.html">ჩემ შესახებ</a>
-        <a href="projects.html">პროექტები</a>
-        <a href="contact.html">კონტაქტი</a>
+      <nav class="footer-nav" aria-label="ქვედა ნავიგაცია" data-i18n-attr="aria-label:footer_nav_aria">
+        <a href="index.html" data-i18n="nav_home">მთავარი</a>
+        <a href="about.html" data-i18n="nav_about">ჩემ შესახებ</a>
+        <a href="projects.html" data-i18n="nav_projects">პროექტები</a>
+        <a href="contact.html" data-i18n="nav_contact">კონტაქტი</a>
       </nav>
-      <a class="footer-link" href="https://github.com/Guga13guga/MyFirstStaticWebsite">GitHub-ზე ნახვა <span aria-hidden="true">↗</span></a>
+      <a class="footer-link" href="https://github.com/Guga13guga/MyFirstStaticWebsite"><span data-i18n="footer_github">GitHub-ზე ნახვა</span> <span aria-hidden="true">↗</span></a>
     </div>
     <div class="container footer-bottom">
-      <p>© <span id="current-year"></span> ჩემი სივრცე. ყველა უფლება დაცულია.</p>
+      <p>© <span id="current-year"></span> <span data-i18n="footer_rights">ჩემი სივრცე. ყველა უფლება დაცულია.</span></p>
     </div>
   </footer>
 
-  <button type="button" class="back-to-top" aria-label="გვერდის თავში ასვლა">
+  <button type="button" class="back-to-top" aria-label="გვერდის თავში ასვლა" data-i18n-attr="aria-label:back_to_top_aria">
     <span aria-hidden="true">↑</span>
   </button>
 </body>
